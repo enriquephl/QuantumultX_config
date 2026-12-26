@@ -86,6 +86,14 @@ DOMAIN-KEYWORD,binance
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,bnbstatic.com
 
+# > Hyperliquid
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,hyperliquid-testnet.xyz
+DOMAIN-SUFFIX,hyperfoundation.org
+DOMAIN,hyperliquid.gitbook.io
+DOMAIN-SUFFIX,hyperevmscan.io
+DOMAIN-SUFFIX,hypurrscan.io
+
 # > BitGet
 DOMAIN-SUFFIX, bitget.com
 DOMAIN-SUFFIX, bitget.org
